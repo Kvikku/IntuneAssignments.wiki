@@ -60,7 +60,7 @@ _22/01/2024 - This method is no longer supported in the newest version (0.2.0) o
 - Authenticate in the app with your Entra admin account. You will need to supply the tenant and application ID.
 
 
-## 5 -.NET Desktop runtime
+## .NET Desktop runtime
 
 You will need to install .NET Desktop runtime 6.0 on your device. 
 
