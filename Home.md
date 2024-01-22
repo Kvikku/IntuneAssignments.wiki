@@ -49,13 +49,16 @@ These permissions are needed to both read and write in the Intune environment.
 
 ## Authentication
 
-### Client secret ( 22/01/2024 - This method is no longer supported in the newest version (0.2.0) of the app. Please transition to using user based authentication
+### Client secret 
+
+_22/01/2024 - This method is no longer supported in the newest version (0.2.0) of the app. Please transition to using user based authentication_
 
 
 
 ### User based authentication
 
-- This is a work in progress. Check back later
+- Authenticate in the app with your Entra admin account. You will need to supply the tenant and application ID.
+
 
 ## 5 -.NET Desktop runtime
 
