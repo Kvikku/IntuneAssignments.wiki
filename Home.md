@@ -31,3 +31,17 @@ The application should look something like this:
     - https://login.microsoftonline.com/common/oauth2/nativeclient
     - msal<YOUR TENANT ID>://auth
     - https://login.live.com/oauth20_desktop.srf
+
+
+
+
+## 3 - API Permissions
+
+The app registration requires the following permissions as type Application (not Delegated).
+
+- DeviceManagementApps.ReadWrite.All
+- DeviceManagementConfiguration.ReadWrite.All
+- DeviceManagementManagedDevices.ReadWrite.All
+- DeviceManagementServiceConfig.ReadWrite.All
+
+These permissions are needed to both read and write in the Intune environment.
