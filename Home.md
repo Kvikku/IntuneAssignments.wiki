@@ -8,13 +8,13 @@ There are some requirements and prerequisites you will need to take care of befo
 
 Please read through this section carefully.
 
-## 1 - Azure tenant
+## Azure tenant
 
 You will need access to an Azure tenant.
 
 
 
-## 2 - App registration
+## App registration
 
 
 You will need to create an App Registration in your Azure tenant. 
@@ -35,7 +35,7 @@ The application should look something like this:
 
 
 
-## 3 - API Permissions
+## API Permissions
 
 The app registration requires the following permissions as type Application (not Delegated).
 
@@ -47,7 +47,7 @@ The app registration requires the following permissions as type Application (not
 These permissions are needed to both read and write in the Intune environment.
 
 
-## 4 - Authentication
+## Authentication
 
 ### Client secret ( 22/01/2024 - This method is no longer supported in the newest version (0.2.0) of the app. Please transition to using user based authentication
 
