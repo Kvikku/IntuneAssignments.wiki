@@ -45,3 +45,22 @@ The app registration requires the following permissions as type Application (not
 - DeviceManagementServiceConfig.ReadWrite.All
 
 These permissions are needed to both read and write in the Intune environment.
+
+
+## 4 - Authentication
+
+### Client secret ( 22/01/2024 - This method is no longer supported in the newest version (0.2.0) of the app. Please transition to using user based authentication
+
+
+
+### User based authentication
+
+- This is a work in progress. Check back later
+
+## 5 -.NET Desktop runtime
+
+You will need to install .NET Desktop runtime 6.0 on your device. 
+
+This can be downloaded here:
+
+https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.24-windows-x64-installer?cid=getdotnetcore
