@@ -83,7 +83,7 @@ When launching the application the first time you will have to enter the followi
 - Tenant ID
 - Client ID
 
-Click the Gear icon in the menu on the left side, enter your authentication info and click _Login _to save. 
+Click the Gear icon in the menu on the left side, enter your authentication info and click _Login_ to save. 
 
 The app will now verify if what you entered is correct. 
 Status can be seen the lower left side.
