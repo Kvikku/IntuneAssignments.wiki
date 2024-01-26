@@ -21,8 +21,6 @@ You will need to create an App Registration in your Azure tenant.
 
 This application will be granted the necessary permissions to complete the deployments in Microsoft Intune.
 
-Authentication is handled through the use of Client ID and Client Secret (Other authentication methods will be implemented in the future).
-
 The application should look something like this:
 
 - Name - Intune Bulk Assignments (or whatever you want)
