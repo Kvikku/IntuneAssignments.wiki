@@ -35,7 +35,7 @@ The application should look something like this:
 
 ## API Permissions
 
-The app registration requires the following permissions as type Delegated (Not Application).
+The app registration requires the following permissions as type _Delegated _(Not _Application_).
 
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All
@@ -83,7 +83,7 @@ When launching the application the first time you will have to enter the followi
 - Tenant ID
 - Client ID
 
-Click the Gear icon in the menu on the left side, enter your authentication info and click OK to save. 
+Click the Gear icon in the menu on the left side, enter your authentication info and click _Login _to save. 
 
 The app will now verify if what you entered is correct. 
 Status can be seen the lower left side.
