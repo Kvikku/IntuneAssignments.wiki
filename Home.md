@@ -80,13 +80,10 @@ https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0
 Download the latest release version to your device, unzip, and navigate to "bin\Debug\net6.0-windows10.0.22621.0", and launch "IntuneAssignments.exe".
 
 
-
-
 When launching the application the first time you will have to enter the following info from your tenant and app registration:
 
 - Tenant ID
 - Client ID
-- Client Secret
 
 Click the Gear icon in the menu on the left side, enter your authentication info and click OK to save. 
 
