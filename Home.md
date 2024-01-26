@@ -35,7 +35,7 @@ The application should look something like this:
 
 ## API Permissions
 
-The app registration requires the following permissions as type __Delegated __(Not _Application_).
+The app registration requires the following permissions as type _Delegated _ (Not _Application_).
 
 - DeviceManagementApps.ReadWrite.All
 - DeviceManagementConfiguration.ReadWrite.All
