@@ -72,17 +72,3 @@ The installer provided with each release will automatically install this for you
 
 
 
-
-
-## Completed features
-
-![](https://img.shields.io/badge/Completed-Stuff-green)
-
-- All Users and All Devices for application deployment
-- All Users and All Devices for policy deployment
-- Update Description property for applications
-- Update Description property for compliance policies
-- View and delete assignments for applications
-- 
-
-
