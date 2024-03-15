@@ -1,3 +1,5 @@
+# Introduction
+
 Welcome to the IntuneAssignments wiki!
 
 Here you will find information about this application, such as how to get started, how to use it, logging and other things.
