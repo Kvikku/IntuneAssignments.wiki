@@ -4,6 +4,8 @@ Welcome to the IntuneAssignments wiki!
 
 Here you will find information about this application, such as how to get started, how to use it, logging and other things.
 
+Please visit the different pages on this wiki to learn more. If there are subjects or information you feel is missing, please do not hesitate to contact me about it!
+
 
 
 ## Community feature requests
