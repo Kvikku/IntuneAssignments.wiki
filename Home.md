@@ -1,11 +1,16 @@
 Welcome to the IntuneAssignments wiki!
 
+Here you will find information about this application, such as how to get started, how to use it, logging and other things.
+
+
 
 ## Community feature requests
 
 If you have other feature request, please post or comment in the discussion tab, and explain to the best of your abilities the desired feature. I appreciate a challenge!
 
+
 # Acknowledgments
+
 ![](https://img.shields.io/badge/Thanks-green)
 - ChatGPT and Copilot Chat
 - Reddit
