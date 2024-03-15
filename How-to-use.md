@@ -48,4 +48,5 @@ Managing existing assignments is done on the assignment subpage (magnifying glas
 1. First you find and double click the application you want to manage assignments for
 2. If the applications have existing assignments they will appear in the list to the right
 3. You can now delete assignments individually or in bulk
-- Deleting only works for applications for the time being
+4. You can also select multiple applications and delete all assignments for all selected applications
+   - Deleting only works for applications for the time being
