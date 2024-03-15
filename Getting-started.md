@@ -60,11 +60,13 @@ _22/01/2024 - This method is no longer supported in the newest version (0.2.0) o
 
 ## .NET Desktop runtime
 
-You will need to install .NET Desktop runtime 6.0 on your device. 
+You will need to install the newest version of .NET Desktop runtime 8 on your device. 
 
 This can be downloaded here:
 
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.24-windows-x64-installer?cid=getdotnetcore
+
+The installer provided with each release will automatically install this for you. If you prefer to clone the repo and run the application that way you must install the runtime on your own.
 
 
 
