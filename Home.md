@@ -24,8 +24,12 @@ In this section I will summarize quickly the core functionality of the app. Plea
 
 - Bulk assign one or more profiles to one or more Entra groups
 - Bulk update the description property for one or more profiles
+- Bulk delete one or more assignments for one profile
+- Bulk delete all assignments for one or more profiles (currently limited to certain profile types)
+
 
 More functionality is planned for the profile section to mirror application functionality, but the scope of work is larger primarly due to how Intune/Graph API has many different types of profiles (Settings catalog, compliance, administrative templates, Android restrictions, macOS custom policy, etc...) and _all_ profile type has some unique quirk that requires it's own code that in most cases aren't re-usable for other types.
+
 
 ## Community feature requests
 
