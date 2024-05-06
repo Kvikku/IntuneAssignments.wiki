@@ -12,21 +12,18 @@
     - Availability
 - Bulk delete
     - Assignments
+       - _Currently being worked on - partial functionality implemented_
     - Policies
     - Applications
 - View and delete assignments for policies
+    - _Currently being worked on - partial functionality implemented_
+
 - Conditional Access
 - Windows Autopilot
   
-  
-
-- Applications
-    - Hide managed store apps from view (description property of store apps for iOS and Android are read only)
 
 ## Security related
 
-- Authentication with work account login
-- Logging to log file
 - Verify API permissions when authenticating
 
 
