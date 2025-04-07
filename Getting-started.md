@@ -30,7 +30,7 @@ The application should look something like this:
 
 _Do not tick any of the default URLs provided by Microsoft, or authentication will fail!_
 
-Image added below for clarity (how it should look when accessing redirect URLs/Authentication after adding the app reg
+Image added below for clarity (how it should look when accessing redirect URLs/Authentication after adding the app reg):
 
 ![image](https://github.com/user-attachments/assets/8f3596cb-bcdd-4ba2-8a76-6b68a8d95954)
 
