@@ -25,11 +25,14 @@ The application should look something like this:
 
 - Name - Intune Bulk Assignments (or whatever you want)
 - Supported account types - Accounts in this organization only
-- Return URL - Mobile and desktop clients - use the default provided in the GUI
-    - https://login.microsoftonline.com/common/oauth2/nativeclient
-    - msal<YOUR TENANT ID>://auth
-    - https://login.live.com/oauth20_desktop.srf
-    - http://localhost 
+- Redirect URL - Mobile and desktop clients - use the default provided in the GUI:
+   - http://localhost/
+
+_Do not tick any of the default URLs provided by Microsoft, or authentication will fail!_
+
+Image added below for clarity (how it should look when accessing redirect URLs/Authentication after adding the app reg
+
+![image](https://github.com/user-attachments/assets/8f3596cb-bcdd-4ba2-8a76-6b68a8d95954)
 
 
 
