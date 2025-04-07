@@ -6,7 +6,6 @@
 
 
 - Assignment options
-    - Filters
     - End user notifications
     - Deadline
     - Availability
@@ -20,6 +19,7 @@
 
 - Conditional Access
 - Windows Autopilot
+- Copy content from a template tenant to a new tenant
   
 
 ## Security related
