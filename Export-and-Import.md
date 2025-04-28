@@ -34,6 +34,23 @@ Currently the following content can be migrated automatically:
 
 Below is a list of known bugs and limitations. These will be fixed in a coming patch (Soon TM).
 
+
 * **Device compliance policies**
 
-Scheduled actions for non compliance aren't being properly migrated. Will
+Scheduled actions for non compliance aren't being properly migrated.
+
+* **Device configurations**
+
+The template type _iOS Features_ is bugged in the Graph API.
+
+* **ADMX ingested template **
+
+Currently not supported.
+
+* **Hybrid Autopilot profiles**
+
+Currently not supported (who cares about it anyway...)
+
+* **Windows Update rings**
+
+There is a known bug where if you try to import 2 or more of these in the same import process only the first is imported. 
