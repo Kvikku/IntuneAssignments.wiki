@@ -15,18 +15,18 @@ You will need to create an app registration in both tenants. In the source tenan
 Currently the following content can be migrated automatically:
 
 
--Settings catalog
--Device config
--Compliance policy
--Autopilot
--Powershell scripts
--Remediation scripts
--macOS shell scripts
--Feature Update
-  - [Requires Windows licensing in the tenant](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites)
--Quality Update
-  - [Requires Windows licensing in the ](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites)
--Windows Update Rings
--Apple BYOD profiles
--Filters
--Groups
+* Settings catalog
+* -Device config
+* -Compliance policy
+* -Autopilot
+* -Powershell scripts
+* -Remediation scripts
+* -macOS shell scripts
+* -Feature Update
+*   - [Requires Windows licensing in the tenant](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites)
+* -Quality Update
+*   - [Requires Windows licensing in the ](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites)
+* -Windows Update Rings
+* -Apple BYOD profiles
+* -Filters
+* -Groups
