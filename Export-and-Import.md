@@ -34,6 +34,6 @@ Currently the following content can be migrated automatically:
 
 Below is a list of known bugs and limitations. These will be fixed in a coming patch (Soon TM).
 
-* Device compliance policies
+* **Device compliance policies**
 
 Scheduled actions for non compliance aren't being properly migrated. Will
