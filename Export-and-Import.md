@@ -29,6 +29,12 @@ Currently the following content can be migrated automatically:
 * Filters
 * Groups
 
+# Content that are being worked on
+
+* Conditional Access Policies
+* App protection
+* App configuration
+* Applications
 
 # Known bugs and limitations
 
