@@ -43,7 +43,7 @@ Scheduled actions for non compliance aren't being properly migrated.
 
 The template type _iOS Features_ is bugged in the Graph API.
 
-* **ADMX ingested template **
+* **ADMX ingested template**
 
 Currently not supported.
 
