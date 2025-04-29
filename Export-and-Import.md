@@ -23,7 +23,7 @@ Currently the following content can be migrated automatically:
 * Remediation scripts
 * macOS shell scripts
 * Feature Update ( [Requires Windows licensing in the tenant](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites) )
-* Quality Update ( [Requires Windows licensing in the ](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites) )
+* Quality Update ( [Requires Windows licensing in the tenant ](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-10-expedite-updates#prerequisites) )
 * Windows Update Rings
 * Apple BYOD profiles
 * Filters
