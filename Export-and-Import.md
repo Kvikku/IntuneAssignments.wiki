@@ -63,7 +63,7 @@ Click the content types (Settings catalog, device compliance, etc...) and either
 
 The result will be displayed in the data grid below. 
 
-All content that remains in the data grid will be imported when you click the _Import _button, so you must remove the content you don't want to deploy by highlighting them and clicking _Clear Selected_ button
+All content that remains in the data grid will be imported when you click the _Import_ button, so you must remove the content you don't want to deploy by highlighting them and clicking _Clear Selected_ button
 
 
 # Known bugs and limitations
