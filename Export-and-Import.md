@@ -50,7 +50,11 @@ Please follow these steps to start using the import functionality. It is recomme
 * You've now arrived on the page for Import-Export. 
 * Click the Azure logo above "source" and enter the necessary information. 
 * Click "Login", and complete the authentication in your browser to the source tenant. 
-* Repeat the same steps for "destination". I recommend having to browser profiles (or two different browsers for this).
+* Repeat the same steps for "destination".
+
+If done correctly you will see a visual cue in the left menu indicating that both tenants have been authenticated to.
+
+You may now select the content you want to migrate from the source tenant. 
 
 
 # Known bugs and limitations
