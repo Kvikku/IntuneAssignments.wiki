@@ -71,11 +71,11 @@ There is a known bug where if you try to import 2 or more of these in the same i
 
 After you've set up the two app registrations (one in each tenant), you must copy the tenant and client ID from both. You will need them before starting the import process.
 
-Start the application and navigate to "Intune Import-Export" from the home page. 
-You've now arrived on the page for Import-Export. 
-Click the Azure logo above "source" and enter the necessary information. 
-Click "Login", and complete the authentication in your browser to the source tenant. 
-Repeat the same steps for "destination". I recommend having to browser profiles (or two different browsers for this).
+* Start the application and navigate to "Intune Import-Export" from the home page. 
+* You've now arrived on the page for Import-Export. 
+* Click the Azure logo above "source" and enter the necessary information. 
+* Click "Login", and complete the authentication in your browser to the source tenant. 
+* Repeat the same steps for "destination". I recommend having to browser profiles (or two different browsers for this).
 
 If done correctly
 
