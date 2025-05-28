@@ -55,6 +55,7 @@ Please follow these steps to start using the import functionality. It is recomme
 
 If done correctly you will see a visual cue in the left menu indicating that both tenants have been authenticated to.
 
+
 ## Select content from source tenant
 
 You may now select the content you want to migrate from the source tenant. 
@@ -64,6 +65,20 @@ Click the content types (Settings catalog, device compliance, etc...) and either
 The result will be displayed in the data grid below. 
 
 All content that remains in the data grid will be imported when you click the _Import_ button, so you must remove the content you don't want to deploy by highlighting them and clicking _Clear Selected_ button
+
+
+## (Optional) Select group assignment
+
+If you would like to add group assignments you can check the box for that, and search and find the groups you want to include.
+
+Remove the groups you don't want to assign, just like you did with the Intune content.
+
+
+## (Optional) Select assignment filters
+
+If you would like to add assignment filters you can check the box for that, and then highlight the filter you want.
+
+Please note that only one filter can be applied for each import, and filters are platform specific. If you include a Windows filter for a macOS settings catalog, things will not work out so good.
 
 
 # Known bugs and limitations
