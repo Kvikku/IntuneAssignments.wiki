@@ -57,7 +57,13 @@ If done correctly you will see a visual cue in the left menu indicating that bot
 
 ## Select content from source tenant
 
-You may now select the content you want to migrate from the source tenant. Click the content types (Settings catalog, device compliance, etc...) and either search for a name or list all. The result will be displayed in the data grid below. All content that remains in the data grid will be imported when you click the _Import _button, so you must remove the content you don't want to deploy by highlighting them and clicking _Clear Selected_ button
+You may now select the content you want to migrate from the source tenant. 
+
+Click the content types (Settings catalog, device compliance, etc...) and either search for a name or list all. 
+
+The result will be displayed in the data grid below. 
+
+All content that remains in the data grid will be imported when you click the _Import _button, so you must remove the content you don't want to deploy by highlighting them and clicking _Clear Selected_ button
 
 
 # Known bugs and limitations
