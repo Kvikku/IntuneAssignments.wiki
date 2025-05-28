@@ -43,6 +43,7 @@ Currently the following content can be migrated automatically:
 
 # How to use
 
+## Configure authentication
 Please follow these steps to start using the import functionality. It is recommended to have two browser sessions (or two different browsers) and being logged into both tenants for this part.
 
 * Copy the Tenant ID and Client ID from both the source and destination tenant
@@ -54,7 +55,9 @@ Please follow these steps to start using the import functionality. It is recomme
 
 If done correctly you will see a visual cue in the left menu indicating that both tenants have been authenticated to.
 
-You may now select the content you want to migrate from the source tenant. 
+## Select content from source tenant
+
+You may now select the content you want to migrate from the source tenant. Click the content types (Settings catalog, device compliance, etc...) and either search for a name or list all. The result will be displayed in the data grid below. All content that remains in the data grid will be imported when you click the _Import _button, so you must remove the content you don't want to deploy by highlighting them and clicking _Clear Selected_ button
 
 
 # Known bugs and limitations
