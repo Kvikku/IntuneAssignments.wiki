@@ -2,6 +2,10 @@
 
 Functionality is being worked on that allows you to copy content from tenant A to tenant B (source to destination). This will help streamline the setup process of a new tenant.
 
+# Feedback wanted
+
+This feature is actively being developed and tested, so please feel free to submit feedback and bug reports! Everything is appreciated.
+
 # Pre reqs
 
 You will need to create an app registration in both tenants. In the source tenant you will need read rights, and in the destination tenant you will need read and write.
