@@ -40,6 +40,19 @@ Currently the following content can be migrated automatically:
 * Applications
 * Windows Expedite Policy
 
+
+# How to use
+
+Please follow these steps to start using the import functionality:
+
+* Copy the Tenant ID and Client ID from both the source and destination tenant
+* Start the application and navigate to "Intune Import-Export" from the home page. 
+* You've now arrived on the page for Import-Export. 
+* Click the Azure logo above "source" and enter the necessary information. 
+* Click "Login", and complete the authentication in your browser to the source tenant. 
+* Repeat the same steps for "destination". I recommend having to browser profiles (or two different browsers for this).
+
+
 # Known bugs and limitations
 
 Below is a list of known bugs and limitations. These will be fixed in a coming patch (Soon TM).
@@ -64,19 +77,4 @@ Currently not supported (who cares about it anyway...)
 * **Windows Update rings**
 
 There is a known bug where if you try to import 2 or more of these in the same import process only the first is imported. 
-
-
-
-# How to use
-
-Please follow these steps to start using the import functionality:
-
-* Copy the Tenant ID and Client ID from both the source and destination tenant
-* Start the application and navigate to "Intune Import-Export" from the home page. 
-* You've now arrived on the page for Import-Export. 
-* Click the Azure logo above "source" and enter the necessary information. 
-* Click "Login", and complete the authentication in your browser to the source tenant. 
-* Repeat the same steps for "destination". I recommend having to browser profiles (or two different browsers for this).
-
-
 
