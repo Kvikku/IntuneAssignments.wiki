@@ -43,7 +43,7 @@ Currently the following content can be migrated automatically:
 
 # How to use
 
-Please follow these steps to start using the import functionality:
+Please follow these steps to start using the import functionality. It is recommended to have two browser sessions (or two different browsers) and being logged into both tenants for this part.
 
 * Copy the Tenant ID and Client ID from both the source and destination tenant
 * Start the application and navigate to "Intune Import-Export" from the home page. 
