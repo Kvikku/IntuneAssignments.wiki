@@ -34,6 +34,7 @@ Currently the following content can be migrated automatically:
 * App protection
 * App configuration
 * Applications
+* Windows Expedite Policy
 
 # Known bugs and limitations
 
