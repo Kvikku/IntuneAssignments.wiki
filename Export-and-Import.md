@@ -95,7 +95,7 @@ When you are happy with the content, assignments (optional) and filters (optiona
 
 A summary page will appear that details the import process.
 
-Further details are available in the deployment log, located at C:\users\$USERNAME\appdata\local\IntuneAssignments
+Further details are available in the deployment log, located at C:\users\\$USERNAME\appdata\local\IntuneAssignments
 
 # Known bugs and limitations
 
