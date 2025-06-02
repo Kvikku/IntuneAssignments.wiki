@@ -47,6 +47,7 @@ The app registration requires the following permissions as type _Delegated_ (Not
 - DeviceManagementServiceConfig.ReadWrite.All
 - User.Read
 - Group.Read.All
+- Organization.Read.All
 
 These permissions are needed to both read and write in the Intune environment.
 
