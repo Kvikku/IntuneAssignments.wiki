@@ -62,6 +62,8 @@ Please follow these steps to start using the import functionality. It is recomme
 
 If done correctly you will see a visual cue in the left menu indicating that both tenants have been authenticated to.
 
+![image](https://github.com/user-attachments/assets/4398ea45-76b0-4888-b4e5-5a937a7c05ec)
+
 
 ## Select content from source tenant
 
