@@ -52,7 +52,7 @@ Please follow these steps to start using the import functionality. It is recomme
 ![image](https://github.com/user-attachments/assets/b9573611-e37c-485c-934d-acc7885b7bef)
 
 * You've now arrived on the page for Import-Export. Click the Azure logo above "source" and enter the necessary information.
-<
+
 ![image](https://github.com/user-attachments/assets/658cd1fc-bd40-411c-9be9-16cfb3835da3)
 
 
