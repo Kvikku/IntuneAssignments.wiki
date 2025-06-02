@@ -55,6 +55,7 @@ Please follow these steps to start using the import functionality. It is recomme
 
 ![image](https://github.com/user-attachments/assets/658cd1fc-bd40-411c-9be9-16cfb3835da3)
 
+![image](https://github.com/user-attachments/assets/63d849e4-9af1-4f99-94a9-883885ec1352)
 
 * Click "Login", and complete the authentication in your browser to the source tenant. 
 * Repeat the same steps for "destination".
