@@ -89,6 +89,13 @@ If you would like to add assignment filters you can check the box for that, and 
 
 Please note that only one filter can be applied for each import, and filters are platform specific. If you include a Windows filter for a macOS settings catalog, things will not work out so good.
 
+## Import content
+
+When you are happy with the content, assignments (optional) and filters (optional) you click the _Import_ button. 
+
+A summary page will appear that details the import process.
+
+Further details are available in the deployment log, located at C:\users\$username\appdata\local\IntuneAssignments
 
 # Known bugs and limitations
 
